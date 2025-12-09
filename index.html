@@ -1,0 +1,521 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Figma Land - JTG Assignment</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Google Fonts: Open Sans -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- ================= HEADER + HERO ================= -->
+  <header class="header">
+    <div class="overlay"></div>
+
+    <nav class="nav container">
+      <!-- LEFT NAV LINKS -->
+      <div class="nav__links">
+        <a href="#" class="nav-link">Home</a>
+        <a href="#" class="nav-link">Product</a>
+        <a href="#" class="nav-link">Pricing</a>
+        <a href="#" class="nav-link">About</a>
+        <a href="#" class="nav-link">Contact</a>
+      </div>
+
+      <!-- CENTER LOGO -->
+      <div class="nav__logo">
+        <img src="./assets/logo.svg" alt="Figma Land Logo">
+      </div>
+
+      <!-- RIGHT SOCIAL ICONS -->
+      <div class="nav__social">
+        <a href="#" class="social-link"><img src="./assets/twitter.svg" alt="Twitter"></a>
+        <a href="#" class="social-link"><img src="./assets/facebook.svg" alt="Facebook"></a>
+        <a href="#" class="social-link"><img src="./assets/linkedin.svg" alt="LinkedIn"></a>
+      </div>
+    </nav>
+
+    <section class="hero container">
+      <h1 class="hero__title">
+        The best products<br />start with Figma
+      </h1>
+      <p class="hero__subtitle">
+        Most calendars are designed for teams. Slate is designed for freelancers
+      </p>
+      <button class="button button-lg">
+        Try For Free
+      </button>
+    </section>
+
+    <!-- Diagonal bottom edge -->
+    <div class="hero__bottom-angle"></div>
+  </header>
+
+  <!-- ================= MAIN CONTENT ================= -->
+  <main style="background: #FFFFFF;">
+    <!-- ================= FEATURES SECTION ================= -->
+<section class="features container">
+  
+  <!-- TOP TEXT -->
+  <h2 class="features__title">Features</h2>
+  <p class="features__subtitle">
+    Most calendars are designed for teams.<br />
+    Slate is designed for freelancers
+  </p>
+
+  <!-- FEATURE GRID -->
+  <div class="features__grid">
+    
+    <!-- FEATURE 1 -->
+    <div class="feature__item">
+      <img src="./assets/circlesquare.svg" alt="OpenType features icon" class="feature__icon">
+      <h3 class="feature__heading">
+        OpenType features<br />
+        Variable fonts
+      </h3>
+      <p class="feature__text">
+        Slate helps you see how many more days you need to work to reach your financial goal.
+      </p>
+    </div>
+
+    <!-- FEATURE 2 -->
+    <div class="feature__item">
+      <img src="./assets/pencildraw.svg" alt="Design icon" class="feature__icon">
+      <h3 class="feature__heading">Design with real data</h3>
+      <p class="feature__text">
+        Slate helps you see how many more days you need to work to reach your financial goal.
+      </p>
+    </div>
+
+    <!-- FEATURE 3 -->
+    <div class="feature__item">
+      <img src="./assets/phoneicon.svg" alt="Action icon" class="feature__icon">
+      <h3 class="feature__heading">
+        Fastest way to<br />
+        take action
+      </h3>
+      <p class="feature__text">
+        Slate helps you see how many more days you need to work to reach your financial goal.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ================= VIDEO SECTION ================= -->
+<section class="video container">
+
+  <div class="video__wrapper">
+
+    <!-- Thumbnail Image -->
+    <img src="./assets/videothumbnail.jpg" alt="Video preview" class="video__image">
+
+    <!-- Play Button Overlay -->
+    <button class="video__play">
+      <img src="./assets/playbutton.svg" alt="Play video">
+    </button>
+
+  </div>
+
+</section>
+
+
+<!-- ================= ORGANIZE SECTION ================= -->
+<section class="organize container">
+
+  <div class="organize__content">
+
+    <!-- LEFT TEXT -->
+    <div class="organize__text">
+      <h2 class="organize__title">Fastest way to </br> organize</h2>
+      <p class="organize__subtitle">
+        Most calendars are designed for teams.
+        Slate is designed for freelancers
+      </p>
+      <button class="button button-lg">Try For Free</button>
+    </div>
+
+    <!-- RIGHT IMAGE -->
+    <div class="organize__image">
+      <img src="./assets/macbook.png" alt="Macbook screen image">
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= NEWSLETTER SECTION ================= -->
+<section class="newsletter container">
+
+  <div class="newsletter__content">
+
+    <!-- LEFT IMAGE -->
+    <div class="newsletter__image">
+      <img src="./assets/man.svg" alt="Newsletter illustration">
+    </div>
+
+    <!-- RIGHT TEXT -->
+    <div class="newsletter__text">
+
+      <h3 class="newsletter__label">At your fingertips</h3>
+
+      <h2 class="newsletter__title">Lightning fast </br> prototyping</h2>
+
+      <h3 class="newsletter__subtitle">Subscribe to our Newsletter</h3>
+      <p class="newsletter__desc">
+        Available exclusively on Figmaland
+      </p>
+
+      <!-- FORM -->
+      <form class="newsletter__form">
+        <input
+          type="email"
+          placeholder="Your Email"
+          class="newsletter__input"
+          required
+        />
+
+        <button class="button newsletter__btn">
+          Subscribe
+        </button>
+      </form>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= PARTNERS SECTION ================= -->
+<section class="partners container">
+
+  <!-- TEXT BLOCK -->
+  <h2 class="partners__title">Partners</h2>
+  <p class="partners__subtitle">
+    Most calendars are designed for teams.<br />
+    Slate is designed for freelancers
+  </p>
+
+  <!-- LOGOS GRID -->
+  <div class="partners__grid">
+
+    <!-- ROW 1 -->
+    <div class="partner__item">
+      <img src="./assets/googlelogo.svg" alt="Google logo">
+    </div>
+
+    <div class="partner__item">
+      <img src="./assets/amazonlogo.svg" alt="Amazon logo">
+    </div>
+
+    <div class="partner__item">
+      <img src="./assets/microsoftlogo.svg" alt="Microsoft logo">
+    </div>
+
+    <div class="partner__item">
+      <img src="./assets/uberlogo.svg" alt="Uber logo">
+    </div>
+
+    <!-- ROW 2 -->
+    <div class="partner__item">
+      <img src="./assets/dropboxlogo.svg" alt="Dropbox logo">
+    </div>
+
+    <div class="partner__item">
+      <img src="./assets/googlelogo.svg" alt="Google logo">
+    </div>
+
+    <div class="partner__item">
+      <img src="./assets/uberlogo.svg" alt="Uber logo">
+    </div>
+
+    <div class="partner__item">
+      <img src="./assets/amazonlogo.svg" alt="Amazon logo">
+    </div>
+
+  </div>
+
+  <!-- BUTTON -->
+  <button class="button partners__btn">
+    Try For Free
+  </button>
+
+</section>
+
+
+<!-- ================= TESTIMONIALS SECTION ================= -->
+<section class="testimonials container">
+
+  <!-- Title -->
+  <h2 class="testimonials__title">Testimonials</h2>
+
+  <!-- IBM logo -->
+  <img src="./assets/IBMlogo.svg" alt="IBM Logo" class="testimonials__brand">
+
+  <!-- Testimonial text -->
+  <p class="testimonials__text">
+    Most calendars are designed for teams. Slate is designed for freelancers <br>
+    who want a simple way to plan their schedule.
+  </p>
+
+  <!-- Profile block -->
+  <div class="testimonial__profile">
+    <img src="./assets/JohnDoe.svg" alt="John Doe" class="profile__img">
+    
+    <div class="profile__info">
+      <h4 class="profile__name">John Doe</h4>
+      <p class="profile__role">UI designer</p>
+    </div>
+  </div>
+
+  <!-- Pagination dots -->
+  <div class="testimonial__dots">
+    <span class="dot active"></span>
+    <span class="dot"></span>
+    <span class="dot"></span>
+  </div>
+
+</section>
+
+
+<!-- ================= PRICING SECTION ================= -->
+<section class="pricing">
+
+  <div class="container">
+
+    <!-- Section title -->
+    <h2 class="pricing__title">Pricing</h2>
+    <p class="pricing__subtitle">
+      Most calendars are designed for teams.<br />
+      Slate is designed for freelancers
+    </p>
+
+    <!-- Pricing cards container -->
+    <div class="pricing__grid">
+
+      <!-- CARD 1 -->
+      <div class="pricing__card">
+        <h3 class="pricing__plan">FREE</h3>
+        <p class="pricing__desc">Organize across all<br />apps by hand</p>
+
+        <div class="pricing__price">
+          <span class="price__value">0</span><span class="price__currency">$</span>
+          <p class="price__period">Per Month</p>
+        </div>
+
+        <ul class="pricing__features">
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+        </ul>
+
+        <button class="button pricing__btn">Order Now</button>
+      </div>
+
+      <!-- CARD 2 (highlighted) -->
+      <div class="pricing__card pricing__card--active">
+        <h3 class="pricing__plan">STANDARD</h3>
+        <p class="pricing__desc">Organize across all<br />apps by hand</p>
+
+        <div class="pricing__price">
+          <span class="price__value">10</span><span class="price__currency">$</span>
+          <p class="price__period">Per Month</p>
+        </div>
+
+        <ul class="pricing__features">
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+        </ul>
+
+        <button class="button pricing__btn">Order Now</button>
+      </div>
+
+      <!-- CARD 3 -->
+      <div class="pricing__card">
+        <h3 class="pricing__plan">BUSINESS</h3>
+        <p class="pricing__desc">Organize across all<br />apps by hand</p>
+
+        <div class="pricing__price">
+          <span class="price__value">99</span><span class="price__currency">$</span>
+          <p class="price__period">Per Month</p>
+        </div>
+
+        <ul class="pricing__features">
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+          <li>Pricing Feature</li>
+        </ul>
+
+        <button class="button pricing__btn">Order Now</button>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= CONTACT SECTION ================= -->
+<section class="contact">
+  <div class="container">
+
+    <!-- Title -->
+    <h2 class="contact__title">Contact Us</h2>
+    <p class="contact__subtitle">
+      Most calendars are designed for teams.<br />
+      Slate is designed for freelancers
+    </p>
+
+    <!-- CONTACT GRID -->
+    <div class="contact__grid">
+
+      <!-- LEFT FORM CARD -->
+      <div class="contact__card">
+        <h3 class="contact__card-title">Contact Us</h3>
+
+        <form class="contact__form">
+          <input type="text" placeholder="Your Name" class="contact__input" />
+          <input type="email" placeholder="Your Email" class="contact__input" />
+          <textarea placeholder="Your Message" class="contact__textarea"></textarea>
+
+          <button class="button contact__btn">Send</button>
+        </form>
+      </div>
+
+      <!-- RIGHT INFO AREA -->
+      <div class="contact__info">
+
+        <!-- Contact details -->
+        <div class="contact__details">
+
+          <div class="contact__detail">
+            <img src="./assets/mapicon.svg" alt="Map icon" />
+            <p>6386 Spring St undefined Anchorage,<br />Georgia 12473 United States</p>
+          </div>
+
+          <div class="contact__detail">
+            <img src="./assets/phoneicon.svg" alt="Phone icon" />
+            <p>(843) 555-0130</p>
+          </div>
+
+          <div class="contact__detail">
+            <img src="./assets/mailicon.svg" alt="Mail icon" />
+            <p>willie.jennings@example.com</p>
+          </div>
+
+        </div>
+
+        <!-- REAL GOOGLE MAP -->
+        <div class="contact__map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.0096568331977!2d-122.419415!3d37.774929!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808f74cccbb3%3A0xada3da6b1e5b2d67!2sSan%20Francisco%2C%20CA!5e0!3m2!1sen!2sus!4v1639858294006!5m2!1sen!2sus"
+            width="100%"
+            height="260"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+
+        <!-- Social icons -->
+        <div class="contact__social">
+          <a href="#"><img src="./assets/twitter.svg" alt="Twitter" /></a>
+          <a href="#"><img class="blue-icon" src="./assets/facebook.svg" alt="Facebook" /></a>
+          <a href="#"><img class="blue-icon" src="./assets/linkedin.svg" alt="LinkedIn" /></a>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+  </main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <!-- COL 1 -->
+      <nav class="footer__col" aria-label="Pages">
+        <h4 class="footer__heading">Pages</h4>
+        <ul class="footer__list">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#partners">Partners</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- COL 2 -->
+      <nav class="footer__col" aria-label="Tomothy">
+        <h4 class="footer__heading">Tomothy</h4>
+        <ul class="footer__list">
+          <li><a href="#eleanor">Eleanor Edwards</a></li>
+          <li><a href="#ted">Ted Robertson</a></li>
+          <li><a href="#annette">Annette Russell</a></li>
+          <li><a href="#jennie">Jennie McKinney</a></li>
+          <li><a href="#gloria">Gloria Richards</a></li>
+        </ul>
+      </nav>
+
+      <!-- COL 3 -->
+      <nav class="footer__col" aria-label="Jane Black">
+        <h4 class="footer__heading">Jane Black</h4>
+        <ul class="footer__list">
+          <li><a href="#philip">Philip Jones</a></li>
+          <li><a href="#product">Product</a></li>
+          <li><a href="#colleen">Colleen Russell</a></li>
+          <li><a href="#marvin">Marvin Hawkins</a></li>
+          <li><a href="#bruce">Bruce Simmons</a></li>
+        </ul>
+      </nav>
+
+      <!-- COL 4 (RIGHT CONTENT) -->
+      <div class="footer__contact">
+        <address class="footer__detail">
+          <img src="./assets/mapicon.svg" alt="Location" />
+          <p>7480 Mockingbird Hill</p>
+        </address>
+        <div class="footer__detail">
+          <img src="./assets/phoneicon.svg" alt="Phone" />
+          <a href="tel:+12395550108" class="footer__phone">(239) 555-0108</a>
+        </div>
+        <div class="footer__social">
+          <a href="#twitter" aria-label="Twitter">
+            <img src="./assets/twitter.svg" alt="" />
+          </a>
+          <a href="#facebook" aria-label="Facebook">
+            <img src="./assets/facebook.svg" alt="" />
+          </a>
+          <a href="#linkedin" aria-label="LinkedIn">
+            <img src="./assets/linkedin.svg" alt="" />
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
